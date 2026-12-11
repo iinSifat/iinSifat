@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="220" viewBox="0 0 1040 220" role="img" aria-labelledby="title description">
+  <title id="title">Safe Space. DATABASE MANAGEMENT COURSEWORK. A locally run PHP/MySQL mental-health support platform with separate patient, professional, volunteer, and admin roles. My contribution: Role-specific flows, verification, bcrypt password hashing, and a relational schema of 48 tables. Status: Coursework · Runs locally · No public deployment.</title>
+  <desc id="description">Safe Space. DATABASE MANAGEMENT COURSEWORK. A locally run PHP/MySQL mental-health support platform with separate patient, professional, volunteer, and admin roles. My contribution: Role-specific flows, verification, bcrypt password hashing, and a relational schema of 48 tables. Status: Coursework · Runs locally · No public deployment.</desc>
+  <style>
+    text { text-rendering: geometricPrecision; }
+    @keyframes rise { from { opacity:0; transform:translateY(14px) } to { opacity:1; transform:none } }
+    @keyframes tile-in { 0% { opacity:0; transform:translateY(28px) scale(.96) } 72% { opacity:1; transform:translateY(-2px) scale(1.01) } 100% { opacity:1; transform:none } }
+    @keyframes graph-pop { 0% { opacity:0; transform:scale(.3) } 72% { opacity:1; transform:scale(1.12) } 100% { opacity:1; transform:none } }
+    @keyframes grow { from { opacity:.45; transform:scaleY(.04) } to { opacity:1; transform:scaleY(1) } }
+    @keyframes pop { 0% { opacity:0; transform:scale(.55) } 72% { opacity:1; transform:scale(1.12) } 100% { opacity:1; transform:none } }
+    @keyframes drift { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-2px) } }
+    @keyframes shine { 0%,15% { opacity:0; transform:translateX(-300px) } 24% { opacity:.85 } 48%,100% { opacity:0; transform:translateX(340px) } }
+    .motion { transform-box:fill-box; transform-origin:center }
+    .count-static { display:none }
+    .count-frame { display:inline }
+    .hero-name { animation:rise .8s cubic-bezier(.2,.7,.2,1) both }
+    .name-first { animation-delay:.1s }
+    .name-second { animation-delay:.28s }
+    .hero-copy { animation:rise .7s ease-out .46s both }
+    .shine-overlay { opacity:0; animation:shine 7s ease-in-out 1.7s infinite }
+    .world-tile { animation:tile-in .9s cubic-bezier(.2,.8,.2,1) both }
+    .world-mark { animation:drift 7s ease-in-out 2s infinite }
+    .graph-cell { animation:graph-pop .42s cubic-bezier(.2,.7,.2,1) both }
+    .activity-bar { transform-box:fill-box; transform-origin:center bottom; animation:grow .8s cubic-bezier(.2,.7,.2,1) both }
+    .best-value { animation:pop .42s ease-out both }
+    .project-card { animation:rise .8s cubic-bezier(.2,.7,.2,1) both }
+    .empty-state { animation:rise .7s ease-out 2.35s both }
+    @media (prefers-reduced-motion: reduce) { .motion { animation:none!important; opacity:1!important; transform:none!important } .shine-overlay { display:none!important } .count-frame { display:none!important } .count-static { display:inline!important } }
+
+  </style>
+
+  <g class="motion project-card" style="animation-delay:5.27s">
+  <rect x="1" y="1" width="1038" height="218" rx="8" fill="#F6F4EF" stroke="#E4DED3"/>
+  <path d="M2 9v200" stroke="#B86F59" stroke-width="3"/>
+  <text x="38" y="42" fill="#716F68" font-family="'Courier New', monospace" font-size="10" letter-spacing="1">DATABASE MANAGEMENT COURSEWORK</text>
+  <text x="38" y="80" fill="#252B30" font-family="Georgia, 'Times New Roman', serif" font-size="27">Safe Space</text>
+  <text x="40" y="171" fill="#716F68" font-family="'Courier New', monospace" font-size="9">COURSEWORK · RUNS LOCALLY · NO PUBLIC DEPLOYMENT</text>
+  <path d="M380 30v158" stroke="#E4DED3"/>
+  <text x="410" y="48" fill="#716F68" font-family="'Courier New', monospace" font-size="9" letter-spacing=".8">PURPOSE</text>
+  <text x="410" y="74" fill="#252B30" font-family="Arial, Helvetica, sans-serif" font-size="13">A locally run PHP/MySQL mental-health support platform with</text><text x="410" y="94" fill="#252B30" font-family="Arial, Helvetica, sans-serif" font-size="13">separate patient, professional, volunteer, and admin roles.</text>
+  <text x="410" y="132" fill="#716F68" font-family="'Courier New', monospace" font-size="9" letter-spacing=".8">MY CONTRIBUTION</text>
+  <text x="410" y="151" fill="#252B30" font-family="Arial, Helvetica, sans-serif" font-size="12">Role-specific flows, verification, bcrypt password hashing,</text><text x="410" y="169" fill="#252B30" font-family="Arial, Helvetica, sans-serif" font-size="12">and a relational schema of 48 tables.</text>
+  <text x="410" y="201" fill="#B86F59" font-family="'Courier New', monospace" font-size="9" letter-spacing=".5">PHP  /  MYSQL  /  HTML &amp; CSS  /  APACHE</text>
+  </g>
+
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-labelledby="title description">
+  <title id="title">Iffat Ibne Nashir Sifat — CSE undergraduate at United International University. Interested in software development and questions at the intersection of machine learning, biology, and public health. Personal introduction.</title>
+  <desc id="description">Iffat Ibne Nashir Sifat — CSE undergraduate at United International University. Interested in software development and questions at the intersection of machine learning, biology, and public health. Personal introduction.</desc>
+  <style>
+    text { text-rendering: geometricPrecision; }
+    @keyframes rise { from { opacity:0; transform:translateY(14px) } to { opacity:1; transform:none } }
+    @keyframes tile-in { 0% { opacity:0; transform:translateY(28px) scale(.96) } 72% { opacity:1; transform:translateY(-2px) scale(1.01) } 100% { opacity:1; transform:none } }
+    @keyframes graph-pop { 0% { opacity:0; transform:scale(.3) } 72% { opacity:1; transform:scale(1.12) } 100% { opacity:1; transform:none } }
+    @keyframes grow { from { opacity:.45; transform:scaleY(.04) } to { opacity:1; transform:scaleY(1) } }
+    @keyframes pop { 0% { opacity:0; transform:scale(.55) } 72% { opacity:1; transform:scale(1.12) } 100% { opacity:1; transform:none } }
+    @keyframes drift { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-2px) } }
+    @keyframes shine { 0%,15% { opacity:0; transform:translateX(-300px) } 24% { opacity:.85 } 48%,100% { opacity:0; transform:translateX(340px) } }
+    .motion { transform-box:fill-box; transform-origin:center }
+    .count-static { display:none }
+    .count-frame { display:inline }
+    .hero-name { animation:rise .8s cubic-bezier(.2,.7,.2,1) both }
+    .name-first { animation-delay:.1s }
+    .name-second { animation-delay:.28s }
+    .hero-copy { animation:rise .7s ease-out .46s both }
+    .shine-overlay { opacity:0; animation:shine 7s ease-in-out 1.7s infinite }
+    .world-tile { animation:tile-in .9s cubic-bezier(.2,.8,.2,1) both }
+    .world-mark { animation:drift 7s ease-in-out 2s infinite }
+    .graph-cell { animation:graph-pop .42s cubic-bezier(.2,.7,.2,1) both }
+    .activity-bar { transform-box:fill-box; transform-origin:center bottom; animation:grow .8s cubic-bezier(.2,.7,.2,1) both }
+    .best-value { animation:pop .42s ease-out both }
+    .project-card { animation:rise .8s cubic-bezier(.2,.7,.2,1) both }
+    .empty-state { animation:rise .7s ease-out 2.35s both }
+    @media (prefers-reduced-motion: reduce) { .motion { animation:none!important; opacity:1!important; transform:none!important } .shine-overlay { display:none!important } .count-frame { display:none!important } .count-static { display:inline!important } }
+
+  </style>
+
+  <defs>
+    <clipPath id="sifat-name">
+      <text x="60" y="236" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="72" letter-spacing="-2.6">Sifat</text>
+    </clipPath>
+    <linearGradient id="name-shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#52738E" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#DCEAF0" stop-opacity=".9"/>
+      <stop offset=".7" stop-color="#52738E" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#52738E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <text x="64" y="68" fill="#716F68" font-family="'Courier New', monospace" font-size="12" letter-spacing="1.2">
+    CSE UNDERGRADUATE  /  UNITED INTERNATIONAL UNIVERSITY
+  </text>
+  <text class="motion hero-name name-first" x="60" y="158" fill="#252B30" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="-2.6">
+    Iffat Ibne Nashir
+  </text>
+  <text class="motion hero-name name-second" x="60" y="236" fill="#252B30" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="-2.6">
+    <tspan font-style="italic" fill="#52738E">Sifat</tspan>
+  </text>
+  <g clip-path="url(#sifat-name)">
+    <rect class="motion shine-overlay" x="60" y="168" width="250" height="82" fill="url(#name-shine)"/>
+  </g>
+
+  <g class="motion hero-copy" fill="#252B30" font-family="Arial, Helvetica, sans-serif" font-size="18">
+    <text x="64" y="302">I’m drawn to software development and questions</text>
+    <text x="64" y="330">at the intersection of machine learning, biology,</text>
+    <text x="64" y="358">and public health. I’m learning by building</text>
+    <text x="64" y="386">projects and strengthening my computer science</text>
+    <text x="64" y="414">foundations.</text>
+  </g>
+
+
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="228" viewBox="0 0 1040 228" role="img" aria-labelledby="title description">
+  <title id="title">Contribution activity will appear after the first successful data refresh.</title>
+  <desc id="description">Contribution activity will appear after the first successful data refresh.</desc>
+  <style>
+    text { text-rendering: geometricPrecision; }
+    @keyframes rise { from { opacity:0; transform:translateY(14px) } to { opacity:1; transform:none } }
+    @keyframes tile-in { 0% { opacity:0; transform:translateY(28px) scale(.96) } 72% { opacity:1; transform:translateY(-2px) scale(1.01) } 100% { opacity:1; transform:none } }
+    @keyframes graph-pop { 0% { opacity:0; transform:scale(.3) } 72% { opacity:1; transform:scale(1.12) } 100% { opacity:1; transform:none } }
+    @keyframes grow { from { opacity:.45; transform:scaleY(.04) } to { opacity:1; transform:scaleY(1) } }
+    @keyframes pop { 0% { opacity:0; transform:scale(.55) } 72% { opacity:1; transform:scale(1.12) } 100% { opacity:1; transform:none } }
+    @keyframes drift { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-2px) } }
+    @keyframes shine { 0%,15% { opacity:0; transform:translateX(-300px) } 24% { opacity:.85 } 48%,100% { opacity:0; transform:translateX(340px) } }
+    .motion { transform-box:fill-box; transform-origin:center }
+    .count-static { display:none }
+    .count-frame { display:inline }
+    .hero-name { animation:rise .8s cubic-bezier(.2,.7,.2,1) both }
+    .name-first { animation-delay:.1s }
+    .name-second { animation-delay:.28s }
+    .hero-copy { animation:rise .7s ease-out .46s both }
+    .shine-overlay { opacity:0; animation:shine 7s ease-in-out 1.7s infinite }
+    .world-tile { animation:tile-in .9s cubic-bezier(.2,.8,.2,1) both }
+    .world-mark { animation:drift 7s ease-in-out 2s infinite }
+    .graph-cell { animation:graph-pop .42s cubic-bezier(.2,.7,.2,1) both }
+    .activity-bar { transform-box:fill-box; transform-origin:center bottom; animation:grow .8s cubic-bezier(.2,.7,.2,1) both }
+    .best-value { animation:pop .42s ease-out both }
+    .project-card { animation:rise .8s cubic-bezier(.2,.7,.2,1) both }
+    .empty-state { animation:rise .7s ease-out 2.35s both }
+    @media (prefers-reduced-motion: reduce) { .motion { animation:none!important; opacity:1!important; transform:none!important } .shine-overlay { display:none!important } .count-frame { display:none!important } .count-static { display:inline!important } }
+
+  </style>
+
+  <rect x="1" y="1" width="1038" height="226" rx="8" fill="#F6F4EF" stroke="#E4DED3"/>
+  <text class="motion empty-state" x="42" y="56" fill="#252B30" font-family="Georgia, 'Times New Roman', serif" font-size="31">A year, <tspan fill="#52738E" font-style="italic">in contributions</tspan></text>
+  <text class="motion empty-state" x="44" y="128" fill="#716F68" font-family="Arial, Helvetica, sans-serif" font-size="16">Contribution activity will appear after the first successful data refresh.</text>
+  <path d="M44 160h950" stroke="#E4DED3"/>
+
+</svg>

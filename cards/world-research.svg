@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="282" viewBox="0 0 340 282" role="img" aria-labelledby="title description">
+  <title id="title">RESEARCH: Machine learning, computational biology, bioinformatics, and cancer research.</title>
+  <desc id="description">RESEARCH: Machine learning, computational biology, bioinformatics, and cancer research.</desc>
+  <style>
+    text { text-rendering: geometricPrecision; }
+    @keyframes rise { from { opacity:0; transform:translateY(14px) } to { opacity:1; transform:none } }
+    @keyframes tile-in { 0% { opacity:0; transform:translateY(28px) scale(.96) } 72% { opacity:1; transform:translateY(-2px) scale(1.01) } 100% { opacity:1; transform:none } }
+    @keyframes graph-pop { 0% { opacity:0; transform:scale(.3) } 72% { opacity:1; transform:scale(1.12) } 100% { opacity:1; transform:none } }
+    @keyframes grow { from { opacity:.45; transform:scaleY(.04) } to { opacity:1; transform:scaleY(1) } }
+    @keyframes pop { 0% { opacity:0; transform:scale(.55) } 72% { opacity:1; transform:scale(1.12) } 100% { opacity:1; transform:none } }
+    @keyframes drift { 0%,100% { transform:translateY(0) } 50% { transform:translateY(-2px) } }
+    @keyframes shine { 0%,15% { opacity:0; transform:translateX(-300px) } 24% { opacity:.85 } 48%,100% { opacity:0; transform:translateX(340px) } }
+    .motion { transform-box:fill-box; transform-origin:center }
+    .count-static { display:none }
+    .count-frame { display:inline }
+    .hero-name { animation:rise .8s cubic-bezier(.2,.7,.2,1) both }
+    .name-first { animation-delay:.1s }
+    .name-second { animation-delay:.28s }
+    .hero-copy { animation:rise .7s ease-out .46s both }
+    .shine-overlay { opacity:0; animation:shine 7s ease-in-out 1.7s infinite }
+    .world-tile { animation:tile-in .9s cubic-bezier(.2,.8,.2,1) both }
+    .world-mark { animation:drift 7s ease-in-out 2s infinite }
+    .graph-cell { animation:graph-pop .42s cubic-bezier(.2,.7,.2,1) both }
+    .activity-bar { transform-box:fill-box; transform-origin:center bottom; animation:grow .8s cubic-bezier(.2,.7,.2,1) both }
+    .best-value { animation:pop .42s ease-out both }
+    .project-card { animation:rise .8s cubic-bezier(.2,.7,.2,1) both }
+    .empty-state { animation:rise .7s ease-out 2.35s both }
+    @media (prefers-reduced-motion: reduce) { .motion { animation:none!important; opacity:1!important; transform:none!important } .shine-overlay { display:none!important } .count-frame { display:none!important } .count-static { display:inline!important } }
+
+  </style>
+
+  <g class="motion world-tile" style="animation-delay:1.23s">
+  <rect x="1" y="1" width="338" height="280" rx="7" fill="#F6F4EF" stroke="#E4DED3"/>
+  <path d="M28 24h34" stroke="#B86F59" stroke-width="2"/>
+  <text x="28" y="48" fill="#716F68" font-family="'Courier New', monospace" font-size="11" letter-spacing="1">
+    02  /  AN INTEREST
+  </text>
+  <g class="motion world-mark">
+    <g fill="none" stroke="#B86F59" stroke-width="1.35">
+      <path d="M261 31c9-9 22-4 23 7 2 11-8 18-18 15-10-3-12-15-5-22z" opacity=".82"/>
+      <path d="M284 46c8-8 19-4 20 6 1 9-7 15-16 13-9-2-11-12-4-19z" opacity=".72"/>
+      <path d="M250 59c7-8 18-5 19 4 1 9-7 14-15 12-8-2-10-10-4-16z" opacity=".62"/>
+      <path d="M272 52l-7 8m18-9 8 3" stroke-linecap="round"/>
+      <circle cx="271" cy="39" r="2.5" fill="#B86F59" stroke="none"/>
+      <circle cx="295" cy="58" r="2.5" fill="#B86F59" stroke="none"/>
+      <circle cx="258" cy="67" r="2.5" fill="#B86F59" stroke="none"/>
+    </g>
+</g>
+  <text x="26" y="123" fill="#252B30" font-family="Georgia, 'Times New Roman', serif" font-size="42" letter-spacing="-.6">RESEARCH</text>
+  <text x="28" y="164" fill="#252B30" font-family="Arial, Helvetica, sans-serif" font-size="15">Machine learning, computational</text><text x="28" y="185" fill="#252B30" font-family="Arial, Helvetica, sans-serif" font-size="15">biology, bioinformatics, and</text><text x="28" y="206" fill="#252B30" font-family="Arial, Helvetica, sans-serif" font-size="15">cancer research.</text>
+  <path d="M28 250h284" stroke="#E4DED3" stroke-width="1"/>
+  <circle cx="29" cy="267" r="2.5" fill="#B86F59"/>
+  <text x="39" y="271" fill="#716F68" font-family="'Courier New', monospace" font-size="10" letter-spacing=".8">
+    CURIOSITY IN PRACTICE
+  </text>
+  </g>
+
+</svg>
