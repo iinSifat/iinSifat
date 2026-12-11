@@ -1,9 +1,4 @@
-<table width="100%" bgcolor="#F6F4EF">
-<tr>
-<td width="60%" valign="middle"><img src="./cards/hero.svg" width="100%" alt="Iffat Ibne Nashir Sifat — CSE undergraduate at United International University. Interested in software development and questions at the intersection of machine learning, biology, and public health."></td>
-<td width="40%" valign="middle"><img src="./assets/image%20copy.png" width="100%" alt="ASCII portrait image supplied for the profile."></td>
-</tr>
-</table>
+<p align="center"><img src="./cards/hero.svg" width="60%" alt="Iffat Ibne Nashir Sifat — CSE undergraduate at United International University. Interested in software development and questions at the intersection of machine learning, biology, and public health."><img src="./assets/profile-portrait.png" width="40%" alt="ASCII portrait image supplied for the profile."></p>
 
 <p align="center">
 <a href="#featured-projects"><img src="./cards/world-build.svg" width="32%" alt="BUILD — Software engineering and development, explored through coursework and personal projects."></a><a href="#featured-projects"><img src="./cards/world-research.svg" width="32%" alt="RESEARCH — Machine learning, computational biology, bioinformatics, and cancer research."></a><a href="#about"><img src="./cards/world-learn.svg" width="32%" alt="LEARN — Strengthening core CS foundations, exploring new ideas, and learning through experimentation."></a>

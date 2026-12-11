@@ -8,12 +8,12 @@ from scripts.profile_data import build_payload
 
 
 class ProfileRenderTests(unittest.TestCase):
-    def test_hero_uses_the_supplied_png_directly(self) -> None:
+    def test_hero_has_an_explicit_card_background_for_dark_mode(self) -> None:
         hero = ElementTree.fromstring(render_profile_art.hero())
         svg_namespace = "{http://www.w3.org/2000/svg}"
-        self.assertEqual(hero.attrib["width"], "640")
+        self.assertEqual(hero.attrib["width"], "660")
         self.assertFalse(any("portrait-row" in node.attrib.get("class", "") for node in hero.iter()))
-        self.assertFalse(
+        self.assertTrue(
             any(
                 node.tag == f"{svg_namespace}rect"
                 and node.attrib.get("fill") == render_profile_art.PAPER
@@ -27,7 +27,7 @@ class ProfileRenderTests(unittest.TestCase):
             )
         )
         preview = render_profile_art.preview_html(None)
-        self.assertIn('src="../assets/image%20copy.png"', preview)
+        self.assertIn('src="../assets/profile-portrait.png"', preview)
         self.assertIn(f"background:{render_profile_art.PAPER}", preview)
 
     def test_activity_cards_render_from_the_shared_data_contract(self) -> None:

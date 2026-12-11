@@ -159,6 +159,8 @@ def hero() -> str:
       <stop offset="1" stop-color="{BLUE}" stop-opacity="0"/>
     </linearGradient>
   </defs>
+  <rect x="0" y="0" width="660" height="440" fill="{PAPER}"/>
+
   <text x="64" y="68" fill="{MUTED}" font-family="{MONO}" font-size="12" letter-spacing="1.2">
     CSE UNDERGRADUATE  /  UNITED INTERNATIONAL UNIVERSITY
   </text>
@@ -182,8 +184,8 @@ def hero() -> str:
 
 """
     return document(
-        640,
-        480,
+        660,
+        440,
         "Iffat Ibne Nashir Sifat — CSE undergraduate at United International University. "
         "Interested in software development and questions at the intersection of machine learning, biology, and public health. "
         "Personal introduction.",
@@ -628,7 +630,7 @@ def preview_html(payload: dict[str, Any] | None) -> str:
   <main>
     <div class="hero-layout">
       <img src="../cards/hero.svg" alt="Iffat Ibne Nashir Sifat — CSE undergraduate at United International University. Interested in software development and questions at the intersection of machine learning, biology, and public health.">
-      <img src="../assets/image%20copy.png" alt="ASCII portrait image supplied for the profile.">
+      <img src="../assets/profile-portrait.png" alt="ASCII portrait image supplied for the profile.">
     </div>
     <nav class="worlds" aria-label="Three interests">
 {cards}
