@@ -59,9 +59,39 @@ class ProfileRenderTests(unittest.TestCase):
             for node in activity.iter(f"{svg_namespace}title")
             if node.text and ":" in node.text
         ]
+        contribution_total = next(
+            node
+            for node in heatmap.iter(f"{svg_namespace}text")
+            if "contributions" in "".join(node.itertext())
+        )
+        month_labels = [
+            node
+            for node in heatmap.iter(f"{svg_namespace}text")
+            if node.text in {"JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"}
+        ]
+        graph_cells = [
+            node
+            for node in heatmap.iter(f"{svg_namespace}rect")
+            if "graph-cell" in node.attrib.get("class", "")
+        ]
+        legend = next(
+            node
+            for node in heatmap.iter(f"{svg_namespace}g")
+            if node.attrib.get("transform") == "translate(858 48)"
+        )
 
         self.assertIn("2026-12-10: 2 contributions", heatmap_titles)
         self.assertIn("2026-12-11: 1 contribution", heatmap_titles)
+        self.assertGreaterEqual(
+            min(float(node.attrib["y"]) for node in month_labels)
+            - float(contribution_total.attrib["y"]),
+            20,
+        )
+        self.assertGreater(
+            min(float(node.attrib["y"]) for node in graph_cells),
+            float(legend.attrib["transform"].split()[1].rstrip(")")) + 50,
+        )
+        self.assertEqual(heatmap.attrib["height"], "250")
         self.assertEqual(len(activity_titles), 12)
         self.assertEqual(payload["total_contributions"], 3)
         self.assertTrue(any("graph-cell" in node.attrib.get("class", "") for node in heatmap.iter()))

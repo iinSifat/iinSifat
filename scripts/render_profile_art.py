@@ -317,12 +317,12 @@ def activity_cards(payload: dict[str, Any] | None) -> tuple[str, str]:
 
 def no_data_heatmap(message: str) -> str:
     body = f"""
-  <rect x="1" y="1" width="1038" height="226" rx="8" fill="{PAPER}" stroke="{RULE}"/>
+  <rect x="1" y="1" width="1038" height="248" rx="8" fill="{PAPER}" stroke="{RULE}"/>
   <text class="motion empty-state" x="42" y="56" fill="{INK}" font-family="{SERIF}" font-size="31">A year, <tspan fill="{BLUE}" font-style="italic">in contributions</tspan></text>
   <text class="motion empty-state" x="44" y="128" fill="{MUTED}" font-family="{SANS}" font-size="16">{html.escape(message)}</text>
   <path d="M44 160h950" stroke="{RULE}"/>
 """
-    return document(1040, 228, message, body)
+    return document(1040, 250, message, body)
 
 
 def no_data_activity(message: str) -> str:
@@ -359,24 +359,24 @@ def heatmap(payload: dict[str, Any]) -> str:
         if day.day <= 7 and day.strftime("%Y-%m") not in seen_months:
             seen_months.add(day.strftime("%Y-%m"))
             month_labels.append(
-                f'<text x="{48 + column * 17}" y="80" fill="{MUTED}" font-family="{MONO}" font-size="10">{day.strftime("%b").upper()}</text>'
+                f'<text x="{48 + column * 17}" y="97" fill="{MUTED}" font-family="{MONO}" font-size="10">{day.strftime("%b").upper()}</text>'
             )
         cells.append(
-            f'<rect class="motion graph-cell" style="animation-delay:{2.2 + column * 0.018 + row * 0.012:.2f}s" x="{48 + column * 17}" y="{96 + row * 17}" width="12" height="12" rx="2" fill="{_heat_level(item["count"], max_count)}">'
+            f'<rect class="motion graph-cell" style="animation-delay:{2.2 + column * 0.018 + row * 0.012:.2f}s" x="{48 + column * 17}" y="{113 + row * 17}" width="12" height="12" rx="2" fill="{_heat_level(item["count"], max_count)}">'
             f'<title>{item["date"]}: {item["count"]} contribution{"s" if item["count"] != 1 else ""}</title></rect>'
         )
     labels = "".join(
-        f'<text x="20" y="{105 + row * 17}" fill="{MUTED}" font-family="{MONO}" font-size="9">{label}</text>'
+        f'<text x="20" y="{122 + row * 17}" fill="{MUTED}" font-family="{MONO}" font-size="9">{label}</text>'
         for row, label in ((1, "M"), (3, "W"), (5, "F"))
     )
     body = f"""
-  <rect x="1" y="1" width="1038" height="226" rx="8" fill="{PAPER}" stroke="{RULE}"/>
+  <rect x="1" y="1" width="1038" height="248" rx="8" fill="{PAPER}" stroke="{RULE}"/>
   <text x="42" y="48" fill="{MUTED}" font-family="{MONO}" font-size="11" letter-spacing="1.1">DAILY CONTRIBUTIONS  /  LAST 12 MONTHS</text>
   <text x="42" y="74" fill="{INK}" font-family="{SERIF}" font-size="25">{payload["total_contributions"]:,} <tspan fill="{BLUE}" font-style="italic">contributions</tspan></text>
   {labels}
   {''.join(month_labels)}
   {''.join(cells)}
-  <g transform="translate(858 190)">
+  <g transform="translate(858 48)">
     <text x="0" y="0" fill="{MUTED}" font-family="{MONO}" font-size="9">LESS</text>
     <rect x="34" y="-10" width="11" height="11" rx="2" fill="#EAE6DD"/>
     <rect x="49" y="-10" width="11" height="11" rx="2" fill="#DCE6EB"/>
@@ -388,7 +388,7 @@ def heatmap(payload: dict[str, Any]) -> str:
 """
     return document(
         1040,
-        228,
+        250,
         f'{payload["total_contributions"]:,} GitHub contributions in the last 12 months',
         body,
     )
